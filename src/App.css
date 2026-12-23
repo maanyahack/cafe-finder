@@ -1,0 +1,264 @@
+/* Navbar */
+
+.navbar {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    padding: 0 2rem;
+    background-color: white;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.nav-links {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #8B5E3C;
+}
+
+
+/* SearchBar */
+
+.search-bar {
+    padding: 3rem 2rem;
+    text-align: center;
+    background-color: #F8F6F2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #29231F;
+}
+
+.search-description {
+    font-size: 1.25rem;
+    margin-bottom: 1.25rem;
+    color: #77716B;
+}
+
+.search-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 550px;
+}
+
+.search-input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.75rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+.search-input:focus {
+    border-color: #8B5E3C;
+}
+
+.search-button {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    background-color: #8B5E3C;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.search-button:hover {
+    background-color: #70472C;
+}
+
+/* auto-fit will make the grid items fit the available space and collapse to the next line if there isn't enough space */
+.cafe-list {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+/* CafeCard */
+.cafe-card {
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    min-height: 220px;
+}
+.cafe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.cafe-name {
+    font-size: 1.25rem;
+    color: #29231f;
+    margin-bottom: 0.5rem;
+}
+
+.cafe-location {
+    color: #77716b;
+    font-size: 0.9rem;
+    margin-bottom: 0.75rem;
+}
+
+.cafe-rating {
+    color: #8b5e3c;
+    font-weight: bold;
+    margin-bottom: 0.75rem;
+}
+
+.cafe-description {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+    .search-form {
+        flex-direction: column;
+    }
+
+    .search-button {
+        width: 100%;
+    }
+}
+
+.no-results {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 3rem 1rem;
+}
+.clear-button {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    background-color:black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Filter section */
+.filter-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    position: relative;
+}
+
+/* Filter button */
+.filter-button {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 20px;
+    background: white;
+    color: #5c4033;
+    border: 1px solid #d8c8bb;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.filter-button:hover {
+    background: #8B5E3C;
+    color: white;
+}
+
+/* Filter panel */
+.filters {
+    width: 290px;
+    margin-top: 12px;
+    padding: 22px;
+    background: white;
+    border: 1px solid #eee5dc;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Individual filter group */
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.filter-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #29231f;
+}
+
+.filter-group select {
+    width: 100%;
+    padding: 12px;
+    background: #faf9f7;
+    border: 1px solid #ddd2c8;
+    border-radius: 7px;
+    color: #444;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+}
+
+.filter-group select:focus {
+    border-color: #8B5E3C;
+}
+
+/* Clear all button */
+.clear-filters-button {
+    width: 100%;
+    padding: 11px;
+    background: white;
+    color: #8B5E3C;
+    border: 1px solid #8B5E3C;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.clear-filters-button:hover {
+    background: #8B5E3C;
+    color: white;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .filter-section {
+        padding: 0 1rem;
+    }
+
+    .filters {
+        width: 100%;
+    }
+}
